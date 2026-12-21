@@ -51,28 +51,49 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 font-family = "UbuntuMono Nerd Font"
+
+
+# Font
+font-family = "UbuntuMono Nerd Font"
+font-size = 12
+
+# Background
+background = #090909
+foreground = #c2beb5
 background-opacity = 0.75
 
-# Kanagawa theme config
-palette = 0=#16161d
-palette = 1=#c34043
-palette = 2=#76946a
-palette = 3=#c0a36e
-palette = 4=#7e9cd8
-palette = 5=#957fb8
-palette = 6=#6a9589
-palette = 7=#c8c093
-palette = 8=#727169
-palette = 9=#e82424
-palette = 10=#98bb6c
-palette = 11=#e6c384
-palette = 12=#7fb4ca
-palette = 13=#938aa9
-palette = 14=#7aa89f
-palette = 15=#dcd7ba
 
-background = 1f1f28
-foreground = dcd7ba
-cursor-color = c8c093
-selection-background = 2d4f67
-selection-foreground = c8c093
+# Cursor
+cursor-color = #e0dcd3
+cursor-text = #090909
+
+# Selection
+selection-background = #35251f
+selection-foreground = #e0dcd3
+
+# Palette
+palette = 0=#191919
+palette = 1=#9e2a22
+palette = 2=#6b7560
+palette = 3=#9a8060
+palette = 4=#756b63
+palette = 5=#80645d
+palette = 6=#8b8980
+palette = 7=#c2beb5
+
+palette = 8=#3b3936
+palette = 9=#b64b3d
+palette = 10=#899477
+palette = 11=#b49a78
+palette = 12=#96877d
+palette = 13=#a17c72
+palette = 14=#aaa69c
+palette = 15=#e0dcd3
+
+# Window
+window-padding-x = 0
+window-padding-y = 0
+window-decoration = false
+
+confirm-close-surface = false
+
