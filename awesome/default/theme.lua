@@ -26,6 +26,22 @@ theme.border_normal = "#090909"
 theme.border_focus  = "#35251f"
 theme.border_marked = "#9e2a22"
 
+theme.bg_home = "#090909"
+theme.fg_home = "#e0dcd3"
+
+-- Icon definitions:
+theme.icons = {
+    home = "󱢾",
+    close = "󰯆"
+}
+
+theme.icon_font = "UbuntuMono Nerd Font 18"
+
+theme.icon_colors = {
+    normal = theme.fg_normal,
+    hover = "#ffffff",
+}
+
 -- defined, the sets are:
 -- taglist_[bg|fg]_[focus|urgent|occupied|empty|volatile]
 -- tasklist_[bg|fg]_[focus|urgent]

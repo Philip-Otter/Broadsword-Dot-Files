@@ -14,6 +14,8 @@ local beautiful = require("beautiful")
 local naughty = require("naughty")
 local menubar = require("menubar")
 local hotkeys_popup = require("awful.hotkeys_popup")
+local xresources = require("beautiful.xresources")
+local dpi = xresources.apply_dpi
 -- Enable hotkeys help widget for VIM and other apps
 -- when client with a matching name is opened:
 require("awful.hotkeys_popup.keys")
@@ -99,8 +101,29 @@ mymainmenu = awful.menu({ items = { { "awesome", myawesomemenu, beautiful.awesom
                                   }
                         })
 
-mylauncher = awful.widget.launcher({ image = beautiful.awesome_icon,
-                                     menu = mymainmenu })
+mylauncher = wibox.widget {
+    {
+        {
+            text = beautiful.icons.home,
+            font = "UbuntuMono Nerd Font 20",
+            valign = "center",
+            widget = wibox.widget.textbox
+        },
+        margins = 5,
+        widget = wibox.container.margin
+    },
+    bg = beautiful.bg_home,
+    fg = beautiful.fg_home,
+    forced_width = 30,
+    forced_height = 30,
+    widget = wibox.container.background
+}
+
+mylauncher:buttons(gears.table.join(
+    awful.button({}, 1, function()
+        mymainmenu:toggle()
+    end)
+))
 
 -- Menubar configuration
 menubar.utils.terminal = terminal -- Set the terminal for applications that require it
@@ -200,7 +223,7 @@ awful.screen.connect_for_each_screen(function(s)
     }
 
     -- Create the wibox
-    s.mywibox = awful.wibar({ position = "top", screen = s })
+    s.mywibox = awful.wibar({ position = "top", screen = s, height = dpi(40) })
 
     -- Add widgets to the wibox
     s.mywibox:setup {
