@@ -134,7 +134,7 @@ require('mini.completion').setup {}
 require('quicker').setup {}
 require('gitsigns').setup {}
 require('lualine').setup {}
-require('kanagawa').setup { trasnparent = true }
+require('kanagawa').setup { transparent = true }
 
 -- Set Theme
 vim.cmd("colorscheme kanagawa")
