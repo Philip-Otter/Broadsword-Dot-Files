@@ -55,17 +55,29 @@ theme.icon_colors = {
 }
 
 -- defined, the sets are:
--- taglist_[bg|fg]_[focus|urgent|occupied|empty|volatile]
 -- tasklist_[bg|fg]_[focus|urgent]
 -- titlebar_[bg|fg]_[normal|focus]
 -- tooltip_[font|opacity|fg_color|bg_color|border_width|border_color]
 -- mouse_finder_[color|timeout|animate_timeout|radius|factor]
 -- prompt_[fg|bg|fg_cursor|bg_cursor|font]
--- hotkeys_[bg|fg|border_width|border_color|shape|opacity|modifiers_fg|label_bg|label_fg|group_margin|font|description_font]
 -- Example:
 --theme.taglist_bg_focus = "#ff0000"
 
+---- taglist_[bg|fg]_[focus|urgent|occupied|empty|volatile]
+-- ==========================================
+-- TAGLIST
+-- ==========================================
+-- Background
+theme.taglist_bg_focus = colorScheme.handleWrapBrown
+theme.taglist_bg_empty = colorScheme.voidBlack
+theme.taglist_bg_occupied = colorScheme.shadowBlack
 
+-- Foreground
+theme.taglist_fg_focus = colorScheme.holyWhite
+theme.taglist_fg_empty = colorScheme.dulledScabard
+theme.taglist_fg_occupied = colorScheme.steelBlade
+
+---- hotkeys_[bg|fg|border_width|border_color|shape|opacity|modifiers_fg|label_bg|label_fg|group_margin|font|description_font]
 -- ==========================================
 -- HOTKEYS POPUP
 -- ==========================================
