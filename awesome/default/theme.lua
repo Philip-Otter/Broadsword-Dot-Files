@@ -5,29 +5,41 @@ local dpi = xresources.apply_dpi
 local gfs = require("gears.filesystem")
 local themes_path = gfs.get_configuration_dir()
 
+local colorScheme = {
+    voidBlack = "#090909",
+    shadowBlack = "#191919",
+    handleWrapBrown = "#673b30",
+    steelBlade = "#c2beb6",
+    silverBlade = "#e0dcd3",
+    holyWhite = "ffffff",
+    dulledScabard = "#3b3936",
+    scabardLeather = "#35251f",
+    rustedBlade = "#9e2a22"
+}
+
 local theme = {}
 
 theme.font          = "ubuntuMono 12"
 
-theme.bg_normal     = "#090909"
-theme.bg_focus      = "#191919"
-theme.bg_urgent     = "#673b30"
-theme.bg_minimize   = "#090909"
+theme.bg_normal     = colorScheme.voidBlack --"#090909"
+theme.bg_focus      = colorScheme.shadowBlack --"#191919"
+theme.bg_urgent     = colorScheme.handleWrapBrown --"#673b30"
+theme.bg_minimize   = colorScheme.voidBlack --"#090909"
 theme.bg_systray    = theme.bg_normal
 
-theme.fg_normal     = "#c2beb5"
-theme.fg_focus      = "#e0dcd3"
-theme.fg_urgent     = "#ffffff"
-theme.fg_minimize   = "#3b3936"
+theme.fg_normal     = colorScheme.steelBlade --"#c2beb5"
+theme.fg_focus      = colorScheme.silverBlade --"#e0dcd3"
+theme.fg_urgent     = colorScheme.holyWhite --"#ffffff"
+theme.fg_minimize   = colorScheme.dulledScabard --"#3b3936"
 
 theme.useless_gap   = dpi(0)
 theme.border_width  = dpi(1)
-theme.border_normal = "#090909"
-theme.border_focus  = "#35251f"
-theme.border_marked = "#9e2a22"
+theme.border_normal = colorScheme.voidBlack --"#090909"
+theme.border_focus  = colorScheme.scabardLeather --"#35251f"
+theme.border_marked = colorScheme.rustedBlade --"#9e2a22"
 
-theme.bg_home = "#090909"
-theme.fg_home = "#e0dcd3"
+theme.bg_home = colorScheme.voidBlack --"#090909"
+theme.fg_home = colorScheme.silverBlade --"#e0dcd3"
 
 -- Icon definitions:
 theme.icons = {
