@@ -50,8 +50,8 @@ theme.icons = {
 theme.icon_font = "UbuntuMono Nerd Font 18"
 
 theme.icon_colors = {
-    normal = theme.fg_normal,
-    hover = "#ffffff",
+    normal = colorScheme.steelBlade, --theme.fg_normal,
+    hover = colorScheme.silverBlade,
 }
 
 -- defined, the sets are:
@@ -70,19 +70,19 @@ theme.icon_colors = {
 -- HOTKEYS POPUP
 -- ==========================================
 
-theme.hotkeys_bg = "#191919"
-theme.hotkeys_fg = "#C2BEB5"
+theme.hotkeys_bg = colorScheme.voidBlack
+theme.hotkeys_fg = colorScheme.silverBlade
 
 -- Popup border
 theme.hotkeys_border_width = dpi(2)
-theme.hotkeys_border_color = "#514F4A"
+theme.hotkeys_border_color = colorScheme.scabardLeather
 
 -- Modifier keys (Super, Ctrl, Alt, etc.)
-theme.hotkeys_modifiers_fg = "#A49F95"
+theme.hotkeys_modifiers_fg = colorScheme.silverBlade
 
 -- Key labels
-theme.hotkeys_label_bg = "#35251F"
-theme.hotkeys_label_fg = "#C2BEB5"
+theme.hotkeys_label_bg = colorScheme.rustedBlade
+theme.hotkeys_label_fg = colorScheme.voidBlack
 
 -- Spacing between groups
 theme.hotkeys_group_margin = dpi(12)
@@ -98,10 +98,10 @@ theme.hotkeys_opacity = 1
 -- Generate taglist squares:
 local taglist_square_size = dpi(4)
 theme.taglist_squares_sel = theme_assets.taglist_squares_sel(
-    taglist_square_size, "#673b30"
+    taglist_square_size, colorScheme.handleWrapBrown
 )
 theme.taglist_squares_unsel = theme_assets.taglist_squares_unsel(
-    taglist_square_size, theme.fg_normal
+    taglist_square_size, colorScheme.dulledScabard
 )
 
 -- Variables set for theming notifications:
