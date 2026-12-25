@@ -113,7 +113,7 @@ theme.taglist_squares_sel = theme_assets.taglist_squares_sel(
     taglist_square_size, colorScheme.handleWrapBrown
 )
 theme.taglist_squares_unsel = theme_assets.taglist_squares_unsel(
-    taglist_square_size, colorScheme.dulledScabard
+    taglist_square_size, colorScheme.shadowBlack
 )
 
 -- Variables set for theming notifications:
