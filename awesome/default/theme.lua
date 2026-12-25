@@ -55,7 +55,6 @@ theme.icon_colors = {
 }
 
 -- defined, the sets are:
--- tasklist_[bg|fg]_[focus|urgent]
 -- titlebar_[bg|fg]_[normal|focus]
 -- tooltip_[font|opacity|fg_color|bg_color|border_width|border_color]
 -- mouse_finder_[color|timeout|animate_timeout|radius|factor]
@@ -63,10 +62,24 @@ theme.icon_colors = {
 -- Example:
 --theme.taglist_bg_focus = "#ff0000"
 
+-- tasklist_[bg|fg]_[focus|urgent]
+-- ==========================================
+-- TASKLIST
+-- ==========================================
+
+-- Background
+theme.tasklist_bg_focus = colorScheme.shadowBlack
+theme.tasklist_bg_urgent = colorScheme.rustedBlade
+
+-- Foreground
+theme.tasklist_fg_focus = colorScheme.steelBlade
+theme.tasklist_fg_urgent = colorScheme.holyWhite
+
 ---- taglist_[bg|fg]_[focus|urgent|occupied|empty|volatile]
 -- ==========================================
 -- TAGLIST
 -- ==========================================
+
 -- Background
 theme.taglist_bg_focus = colorScheme.handleWrapBrown
 theme.taglist_bg_empty = colorScheme.voidBlack
