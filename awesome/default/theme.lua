@@ -8,13 +8,13 @@ local themes_path = gfs.get_configuration_dir()
 local colorScheme = {
     voidBlack = "#090909",
     shadowBlack = "#191919",
-    handleWrapBrown = "#673b30",
+    handleWrapBrown = "#49332c",
     steelBlade = "#c2beb6",
     silverBlade = "#e0dcd3",
-    holyWhite = "ffffff",
+    holyWhite = "#ffffff",
     dulledScabard = "#3b3936",
-    scabardLeather = "#35251f",
-    rustedBlade = "#9e2a22"
+    scabardLeather = "#30231e",
+    rustedBlade = "#9e3027"
 }
 
 local theme = {}
