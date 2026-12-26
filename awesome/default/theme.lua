@@ -55,11 +55,39 @@ theme.icon_colors = {
 }
 
 -- defined, the sets are:
--- tooltip_[font|opacity|fg_color|bg_color|border_width|border_color]
--- mouse_finder_[color|timeout|animate_timeout|radius|factor]
+
 -- prompt_[fg|bg|fg_cursor|bg_cursor|font]
--- Example:
---theme.taglist_bg_focus = "#ff0000"
+-- ==========================================
+-- PROMPT
+-- ==========================================
+
+-- Background
+theme.prompt_bg = colorScheme.rustedBlade
+theme.prompt_bg_cursor = colorScheme.steelBlade
+
+-- Foreground
+theme.prompt_fg = colorScheme.silverBlade
+theme.fg_cursor = colorScheme.steelBlade
+
+---- mouse_finder_[color|timeout|animate_timeout|radius|factor]
+-- ==========================================
+-- MOUSE FINDER
+-- ==========================================
+
+
+---- tooltip_[font|opacity|fg_color|bg_color|border_width|border_color]
+-- ==========================================
+-- TOOLTIP
+-- ==========================================
+
+-- Background
+theme.tooltip_bg_color = colorScheme.voidBlack
+theme.tooltip_opacity = 0.75
+theme.tooltip_border_width = dpi(1)
+theme.tooltip_border_color = colorScheme.handleWrapBrown
+
+-- Foreground
+theme.tooltip_fg_color = colorScheme.steelBlade
 
 ---- titlebar_[bg|fg]_[normal|focus]
 -- ==========================================
