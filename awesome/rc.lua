@@ -19,6 +19,10 @@ local dpi = xresources.apply_dpi
 -- Enable hotkeys help widget for VIM and other apps
 -- when client with a matching name is opened:
 require("awful.hotkeys_popup.keys")
+-- load vars table
+local vars = require("vars")
+-- Load Menu Tables
+local menu_utilities = require("menus.utilities")
 
 -- Allows for window transparancy
 awful.spawn.once("picom -b")
@@ -54,9 +58,9 @@ beautiful.init(gears.filesystem.get_configuration_dir().. "default/theme.lua")
 beautiful.font = "UbuntuMono Nerd Font 12"
 
 -- This is used later as the default terminal and editor to run.
-terminal = "ghostty"
-editor = os.getenv("EDITOR") or "nvim"
-editor_cmd = terminal .. " -e " .. editor
+local terminal = vars.terminal
+local editor = vars.editor
+local editor_cmd = vars.editor_cmd
 
 -- Default modkey.
 -- Usually, Mod4 is the key with a logo between Control and Alt.
@@ -98,7 +102,8 @@ myawesomemenu = {
 }
 
 mymainmenu = awful.menu({ items = { { "awesome", myawesomemenu, beautiful.awesome_icon },
-                                    { "open terminal", terminal }
+                                    { "open terminal", terminal },
+				    { "Utilities", menu_utilities }
                                   }
                         })
 
