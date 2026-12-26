@@ -23,6 +23,7 @@ require("awful.hotkeys_popup.keys")
 local vars = require("vars")
 -- Load Menu Tables
 local menu_utilities = require("menus.utilities")
+local menu_system = require("menus.system")
 
 -- Allows for window transparancy
 awful.spawn.once("picom -b")
@@ -103,6 +104,7 @@ myawesomemenu = {
 
 mymainmenu = awful.menu({ items = { { "awesome", myawesomemenu, beautiful.awesome_icon },
                                     { "open terminal", terminal },
+				    { "System", menu_system },
 				    { "Utilities", menu_utilities }
                                   }
                         })
