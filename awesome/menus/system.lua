@@ -1,7 +1,6 @@
 local vars = require("vars")
 
 local system_menu_monitors = {
-	{"Battery", vars.terminal .. " -e jolt"},
 	{"System Monitor", vars.terminal .. " -e btm"}
 }
 
