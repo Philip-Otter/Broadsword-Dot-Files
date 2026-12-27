@@ -11,6 +11,7 @@ local system_menu_power = {
 }
 
 local system_menu = {
+	{"Audio", helpers.terminal_command("wiremix")},
 	{"Monitors", system_menu_monitors},
 	{"Power", system_menu_power}
 }
