@@ -24,6 +24,7 @@ local vars = require("vars")
 -- Load Menu Tables
 local menu_utilities = require("menus.utilities")
 local menu_system = require("menus.system")
+local menu_media = require("menus.media")
 
 -- Allows for window transparancy
 awful.spawn.once("picom -b")
@@ -103,6 +104,7 @@ myawesomemenu = {
 }
 
 mymainmenu = awful.menu({ items = { { "awesome", myawesomemenu, beautiful.awesome_icon },
+				    { "Media", menu_media },
                                     { "open terminal", terminal },
 				    { "System", menu_system },
 				    { "Utilities", menu_utilities }
