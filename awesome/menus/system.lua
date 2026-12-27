@@ -1,7 +1,8 @@
 local helpers = require("helpers")
 
 local system_menu_monitors = {
-	{"System Monitor", helpers.terminal_command("btm")}
+	{"System Monitor", helpers.terminal_command("btm")},
+	{"Systemd", helpers.terminal_command("systemctl-tui")}
 }
 
 local system_menu_power = {
