@@ -1,12 +1,12 @@
-local vars = require("vars")
+local helpers = require("helpers")
 
 local system_menu_monitors = {
-	{"System Monitor", vars.terminal .. " -e btm"}
+	{"System Monitor", helpers.terminal_command("btm")}
 }
 
 local system_menu_power = {
-	{"Restart System", vars.terminal .. " -e sudo shutdown now -r" },
-	{"Shutdown System", vars.terminal .. " -e sudo shutdown now" }
+	{"Restart System", helpers.terminal_command("sudo shutdown now -r") },
+	{"Shutdown System", helpers.terminal_command("sudo shutdown now") }
 }
 
 local system_menu = {
