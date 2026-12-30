@@ -128,6 +128,7 @@ vim.pack.add({
 
 -- Enable LSPs
 vim.lsp.enable('lua')
+vim.lsp.enable('roslyn_ls')
 
 require('fzf-lua').setup { fzf_colors = true }
 require('mini.completion').setup {}
