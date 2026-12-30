@@ -28,3 +28,7 @@ PROMPT='%F{#a8a9ad}0%f%F{#673b30}---%f%F{#a8a9ad}{%f%F{#c2beb5}====%f%F{#9e2a22}
 
 # Right prompt
 RPROMPT='%F{#3b3936}[%D{%Y-%m-%d}]%f %F{#673b30}-%f %F{#3b3936}[%D{%H:%M}]%f %F{#673b30}-%f %F{#3b3936}[%n@%M]%f'
+
+# Path Inclusions
+## Dotnet Tools
+export PATH="$PATH:$HOME/.dotnet/tools"
