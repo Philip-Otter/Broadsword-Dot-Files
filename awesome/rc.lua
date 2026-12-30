@@ -105,7 +105,6 @@ myawesomemenu = {
 
 mymainmenu = awful.menu({ items = { { "awesome", myawesomemenu, beautiful.awesome_icon },
 				    { "Media", menu_media },
-                                    { "open terminal", terminal },
 				    { "System", menu_system },
 				    { "Utilities", menu_utilities }
                                   }
