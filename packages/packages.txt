@@ -21,6 +21,7 @@ ghidra
 ghostty
 git
 github-cli
+godot-mono
 gst-plugin-pipewire
 heretek
 imagemagick
@@ -36,9 +37,11 @@ limine
 linux
 linux-firmware
 linux-lts
+love
 ltrace
 lua-language-server
 man-db
+metasploit
 mkinitcpio
 neovim
 newsboat
@@ -58,6 +61,7 @@ strace
 sudo
 systemctl-tui
 termshark
+tombi
 tree
 ttf-ubuntu-mono-nerd
 ufw
