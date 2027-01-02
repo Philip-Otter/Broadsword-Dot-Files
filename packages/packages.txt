@@ -8,6 +8,8 @@ bluetui
 bluez
 bluez-utils
 bottom
+brightnessctl
+caligula
 chafa
 dotnet-sdk
 efibootmgr
@@ -51,6 +53,7 @@ poppler
 resvg
 ripgrep
 sof-firmware
+steam
 strace
 sudo
 systemctl-tui
